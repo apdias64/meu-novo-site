@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ada Lovelace | Pioneira da Computação</title>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>Mulheres que Fizeram História na Tecnologia</h1>
+    </header>
+
+    <main>
+        <section>
+            <article>
+                <h2>Ada Lovelace</h2>
+                <p>Augusta Ada King, condessa de Lovelace, nasceu em Londres em 1815. Mais conhecida como <strong>Ada Lovelace</strong>, foi a primeira pessoa a escrever um algoritmo para ser processado por uma máquina na história da computação.</p>
+
+                <img src="img/adaPintura.png" alt="Pintura colorida de Ada Lovelace">
+
+                <h3 class="titulo-verde">Infância</h3>
+                <p>Seu pai era o poeta romântico Lord Byron, conhecido por seus excessos. Sua mãe era a rica e culta Annabella Milbanke, apaixonada por matemática e pouco paciente com as excentricidades do marido.</p>
+                <p>Annabella foi mãe solo e investiu na educação rigorosa da menina, acreditando que, se a filha se interessasse por matemática, se afastaria das tendências excêntricas herdadas do pai.</p>
+                <p>Ada era fascinada por matemática e poesia. Aos doze anos, escreveu um livro chamado <em>Flyology</em>, com planos para a construção de uma máquina de voar.</p>
+
+                <img src="img/adaCrianca.png" alt="Pintura de Ada criança">
+
+                <h3 class="titulo-vermelho">Juventude</h3>
+                <p>Aos 17 anos, Ada conheceu o matemático Charles Babbage e sua "máquina diferencial". Ela foi uma das poucas pessoas que realmente entendeu o potencial daquela invenção, vendo possibilidades que nem o próprio criador havia imaginado.</p>
+
+                <h3 class="titulo-amarelo">Vida Adulta</h3>
+                <p>Enquanto traduzia artigos sobre o novo Engenho Analítico de Babbage, Ada percebeu que os números poderiam representar letras e notas musicais. Ao criar instruções detalhadas, ela escreveu o <strong>primeiro programa de computador da história</strong>.</p>
+                
+                <img src="img/adaTabela.png" alt="Algoritmo de Ada Lovelace">
+            </article>
+
+            <form class="formulario">
+                <hr>
+                <h3>Receba novidades sobre tecnologia</h3>
+                
+                <label for="nome">Nome:</label>
+                <input id="nome" type="text" placeholder="Seu nome completo">
+                
+                <label for="email">Email:</label>
+                <input id="email" type="email" placeholder="seu@email.com">
+                
+                <label for="telefone">Telefone:</label>
+                <input id="telefone" type="tel" placeholder="(00) 00000-0000">
+                
+                <button type="button" id="botaoEnviar" onclick="validaFormulario()">Enviar Agora</button>
+            </form>
+        </section>
+    </main>
+
+    <aside>
+        <h3>Conheça outras pioneiras:</h3>
+        <nav>
+            <ul>
+                <li><a target="_blank" rel="noopener" href="https://pt.wikipedia.org/wiki/Grace_Hopper">Grace Hopper</a></li>
+                <li><a target="_blank" rel="noopener" href="https://pt.wikipedia.org/wiki/Dorothy_Vaughan">Dorothy Vaughan</a></li>
+                <li><a target="_blank" rel="noopener" href="https://pt.wikipedia.org/wiki/Margaret_Hamilton_(cientista_da_computa%C3%A7%C3%A3o)">Margaret Hamilton</a></li>
+                <li><a target="_blank" rel="noopener" href="https://pt.wikipedia.org/wiki/Katherine_Johnson">Katherine Johnson</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <script>
+        function validaFormulario(){
+            const nome = document.getElementById("nome").value;
+            const email = document.getElementById("email").value;
+            const telefone = document.getElementById("telefone").value;
+
+            if(nome !== "" && email !== "" && telefone !== ""){
+                alert("Prontinho, " + nome + "! Você receberá as novidades por email.");
+            } else {
+                alert("Por favor, preencha todos os campos: Nome, Email e Telefone.");
+            }
+        }
+    </script>
+
+</body>
+</html>
